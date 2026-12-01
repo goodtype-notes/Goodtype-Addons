@@ -43,6 +43,11 @@ CATALOG = {
         "3c7b9d349406055325ee05156505328d763e3c684cdbc36d1c361a59c92a7acd",
         None,
     ),
+    "opal-handoff": (
+        "/goodtype-notes/Goodtype-OPAL-Handoff",
+        "7b638155bdf000acf3f30c412bab2a147945e7271681033d13d25bce90f4dd5b",
+        None,
+    ),
 }
 
 # The signed descriptors and source entries for these three immutable assets predate the transfer.
