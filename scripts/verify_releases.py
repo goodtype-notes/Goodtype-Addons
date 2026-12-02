@@ -149,7 +149,10 @@ def verify_manifest(zip_file, addon, release, legacy, populate=False):
                 and manifest["apiVersion"] == release["api"] == "goodtype-api 0.1"
                 and manifest["target"] == release["target"], "manifest identity mismatch")
         if kind == "content":
-            require(manifest["transport"] == "content" and manifest["permissions"] == []
+            # Mirrors the host: only the catalog's handoff pack may hold the handoff folder.
+            permitted = [["handoff-folder"]] if addon_id == "opal-handoff" else []
+            require(manifest["transport"] == "content"
+                    and manifest["permissions"] in ([[]] + permitted)
                     and "entrypoint" not in manifest, "content pack must be declarative")
         else:
             require(manifest["transport"] == "stdio-jsonrpc" and manifest["entrypoint"] == executable,

@@ -68,7 +68,7 @@ TRANSFERRED_ASSETS = {
         "415bc6a86c6e1340d0a04b7876cdaca9089cbcaa9ceefd899c08386043d02e38",
     ),
 }
-CONTENT_PACKS = {"engineering-shapes", "study-templates"}
+CONTENT_PACKS = {"engineering-shapes", "study-templates", "opal-handoff"}
 RECOGNIZERS = {"math"}
 
 
