@@ -31,7 +31,7 @@ The format-2 asset includes every release and permits optional `requires` and
 
 [feature-versions.json](feature-versions.json) maps features to the first Goodtype
 version that shipped them: `end-caps`, `group-stretch` and `path-edit-v0` require
-`0.3.10`, and `scoped-reads-v0` requires `0.3.22`. `add_releases.py` reads requirements from the verified package
+`0.3.10`, `scoped-reads-v0` requires `0.3.22`, and `link-handoff-v0` requires `0.3.25`. `add_releases.py` reads requirements from the verified package
 manifest and computes the highest required version. Unknown features are rejected
 until the table is updated. `--min-goodtype X.Y.Z` optionally raises the minimum
 for the requested releases; it cannot lower it. Network validation checks that
