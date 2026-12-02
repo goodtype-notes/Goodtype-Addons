@@ -159,6 +159,25 @@
           "sha256": "d29a6d1ab750d658022c888730d1f14269ca49a3695ed519cfd5a1d500866217"
         }
       ]
+    },
+    {
+      "id": "opal-handoff",
+      "repository": "/goodtype-notes/Goodtype-OPAL-Handoff",
+      "publicKey": "7b638155bdf000acf3f30c412bab2a147945e7271681033d13d25bce90f4dd5b",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api": "goodtype-api 0.1",
+          "target": "x86_64-pc-windows-msvc",
+          "url": "https://github.com/goodtype-notes/Goodtype-OPAL-Handoff/releases/download/v0.1.0/goodtype-opal-handoff-0.1.0-windows-x64.zip",
+          "size": 2253,
+          "sha256": "fe9582a02de648f8f33aae0fc9d462ec441b4e55ea27074cb6c80c8521ecf341",
+          "requires": [
+            "link-handoff-v0"
+          ],
+          "minGoodtype": "0.3.26"
+        }
+      ]
     }
   ]
 }
