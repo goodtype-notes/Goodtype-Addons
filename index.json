@@ -24,6 +24,14 @@
           "url": "https://github.com/goodtype-notes/Goodtype-Goodnotes-Importer/releases/download/v0.1.4/goodtype-goodnotes-importer-0.1.4-windows-x64.zip",
           "size": 14882246,
           "sha256": "a5f0544f580e70d1bfbf77567309f59397c3e0c3bae2446af60054d8164c5407"
+        },
+        {
+          "version": "0.1.5",
+          "api": "goodtype-api 0.1",
+          "target": "x86_64-pc-windows-msvc",
+          "url": "https://github.com/goodtype-notes/Goodtype-Goodnotes-Importer/releases/download/v0.1.5/goodtype-goodnotes-importer-0.1.5-windows-x64.zip",
+          "size": 14890093,
+          "sha256": "f3cff31f064f00f41cc7ca28e3c897b737f277351859e810b13d036fc01b63ea"
         }
       ]
     },
