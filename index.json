@@ -192,6 +192,19 @@
             "link-handoff-v0"
           ],
           "minGoodtype": "0.3.26"
+        },
+        {
+          "version": "0.2.0",
+          "api": "goodtype-api 0.1",
+          "target": "x86_64-pc-windows-msvc",
+          "url": "https://github.com/goodtype-notes/Goodtype-OPAL-Handoff/releases/download/v0.2.0/goodtype-opal-handoff-0.2.0-windows-x64.zip",
+          "size": 2673,
+          "sha256": "f1105878cf003c49bcc8470ef81e84fc467020b80f515c847146edc2f3e2ca37",
+          "requires": [
+            "link-handoff-v0",
+            "handoff-followers-v0"
+          ],
+          "minGoodtype": "0.4.2"
         }
       ]
     }
